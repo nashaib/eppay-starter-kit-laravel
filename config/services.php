@@ -36,7 +36,7 @@ return [
     ],
     'eppay' => [
         'api_key' => env('EPPAY_API_KEY'),
-        'api_url' => env('EPPAY_API_URL', 'https://eppay.io'),
+        'api_url' => env('EPPAY_API_URL', 'https://eppay.zincirx.com'),
         'wallet_address' => env('EPPAY_WALLET_ADDRESS'),
         'rpc_url' => env('EPPAY_RPC_URL', 'https://chain.scimatic.net'),
         'token_address' => env('EPPAY_TOKEN_ADDRESS'),

@@ -65,7 +65,7 @@ class OrderController extends Controller
             ],
         ]);
 
-        $successUrl = "https://eppay.io/payment-success";
+        $successUrl = "https://eppay.zincirx.com/payment-success";
         $paymentData = $this->eppayService->generatePayment($totalAmount, $successUrl);
 
         if ($paymentData && isset($paymentData['paymentId'])) {

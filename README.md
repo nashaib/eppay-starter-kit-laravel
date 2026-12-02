@@ -2,7 +2,7 @@
 
 [![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20.svg)](https://laravel.com)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.x-38B2AC.svg)](https://tailwindcss.com)
-[![Eppay](https://img.shields.io/badge/Eppay-Integrated-4A90E2.svg)](https://eppay.io)
+[![Eppay](https://img.shields.io/badge/Eppay-Integrated-4A90E2.svg)](https://eppay.zincirx.com)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A **free, open-source e-commerce marketplace** platform with built-in **Eppay cryptocurrency payment gateway**. Start accepting USDT payments in minutes with this production-ready Laravel application.
@@ -75,7 +75,7 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-4. **Configure Eppay** (Get your API key from [eppay.io](https://eppay.io))
+4. **Configure Eppay** (Get your API key from [eppay.zincirx.com](https://eppay.zincirx.com))
 ```env
 EPPAY_API_KEY=your_api_key_here
 EPPAY_WALLET_ADDRESS=your_wallet_address_here
@@ -97,14 +97,14 @@ php artisan serve
 
 ### Setting Up Eppay Payments
 
-1. **Sign up at [eppay.io](https://eppay.io)** - It's free!
+1. **Sign up at [eppay.zincirx.com](https://eppay.zincirx.com)** - It's free!
 2. **Get your API credentials** from the dashboard
 3. **Add to your `.env` file**:
 
 ```env
 # Eppay Configuration
 EPPAY_API_KEY=your_api_key_here
-EPPAY_API_URL=https://eppay.io
+EPPAY_API_URL=https://eppay.zincirx.com
 EPPAY_WALLET_ADDRESS=0x_your_wallet_address
 EPPAY_RPC_URL=https://chain.scimatic.net
 EPPAY_TOKEN_ADDRESS=0x_token_address
@@ -227,7 +227,7 @@ use App\Services\EppayService;
 $eppayService = new EppayService();
 $payment = $eppayService->generatePayment(
     amount: 99.99,
-    successUrl: 'https://eppay.io/payment-success',
+    successUrl: 'https://eppay.zincirx.com/payment-success',
     walletAddress: $seller->eppay_wallet_address
 );
 
@@ -276,20 +276,20 @@ npm run build
 
 ## 📞 Support
 
-- 📧 **Email**: support@eppay.io
+- 📧 **Email**: info@zincirx.com
 - 💬 **Discord**: [Join our community](https://discord.gg/eppay)
-- 📚 **Docs**: [docs.eppay.io](https://docs.eppay.io)
+- 📚 **Docs**: [eppay.zincirx.com/docs](https://eppay.zincirx.com/docs)
 - 🐛 **Issues**: [GitHub Issues](https://github.com/eppay/eppay-marketplace/issues)
 
 ## 🙏 Credits
 
-Built with ❤️ by the [Eppay](https://eppay.io) team to make crypto payments accessible to everyone.
+Built with ❤️ by the [Eppay](https://eppay.zincirx.com) team to make crypto payments accessible to everyone.
 
 ### Technologies Used
 - [Laravel](https://laravel.com) - The PHP framework
 - [Tailwind CSS](https://tailwindcss.com) - For styling
 - [Alpine.js](https://alpinejs.dev) - For interactivity
-- [Eppay](https://eppay.io) - Crypto payment gateway
+- [Eppay](https://eppay.zincirx.com) - Crypto payment gateway
 
 ## 📄 License
 
@@ -300,10 +300,10 @@ This project is open source and available under the [MIT License](LICENSE).
 <div align="center">
   <h3>Start Accepting Crypto Payments Today!</h3>
   <p>
-    <a href="https://eppay.io/register">Get Your Free Eppay Account</a> •
+    <a href="https://eppay.zincirx.com/register">Get Your Free Eppay Account</a> •
     <a href="https://demo.eppay-marketplace.com">View Demo</a> •
-    <a href="https://docs.eppay.io">Documentation</a>
+    <a href="https://eppay.zincirx.com/docs">Documentation</a>
   </p>
   
-  <p>Made with ❤️ by <a href="https://eppay.io">Eppay</a></p>
+  <p>Made with ❤️ by <a href="https://eppay.zincirx.com">Eppay</a></p>
 </div>

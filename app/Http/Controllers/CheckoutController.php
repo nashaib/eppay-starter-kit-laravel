@@ -218,7 +218,7 @@ class CheckoutController extends Controller
             return back()->with('error', 'Payment configuration error. Please contact support.');
         }
 
-        $successUrl = "https://eppay.io/payment-success";
+        $successUrl = "https://eppay.zincirx.com/payment-success";
         
         Log::info('Calling Eppay service', [
             'amount' => $order->total_amount,
